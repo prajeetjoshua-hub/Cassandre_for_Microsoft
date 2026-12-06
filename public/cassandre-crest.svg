@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="66 89 410 398">
+  <title>Cassandré gold owl crest</title>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d6b879"/>
+      <stop offset=".48" stop-color="#c5a76d"/>
+      <stop offset="1" stop-color="#99783f"/>
+    </linearGradient>
+    <g id="branch" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M294 454c-20-13-42-14-67-20-56-14-93-50-105-94-9-35-9-79 1-118"/>
+      <path d="M119 229c-8-17-6-34 8-49 7 18 4 34-8 49Zm-5 44c-16-11-23-28-24-46 15 10 27 27 24 46Zm1 15c3-20 14-38 30-50-3 19-12 38-30 50Zm7 35c-18-5-33-24-38-43 19 8 35 25 38 43Zm12 10c-4-15 0-31 12-47 4 16 4 34-12 47Zm8 29c-21-1-38-11-46-29 20 3 37 10 46 29Zm27 26c-12-13-16-31-10-49 14 13 19 30 10 49Zm4 8c-20 6-40-1-54-15 20-3 39 1 54 15Zm48 31c-17-11-29-27-30-47 19 9 30 24 30 47Zm-8 3c-17 8-34 8-54-3 19-8 36-10 54 3Z"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="url(#gold)" stroke-width="9" stroke-linejoin="miter">
+    <path d="M187 162l-22 9v100c0 52 34 98 105 134 71-36 105-82 105-134V171l-22-9"/>
+    <path d="M216 147c15-13 33-21 54-21s39 8 54 21"/>
+    <path d="M270 183c-15-33-52-22-75-52-2 21 11 38 34 51 23 13 34 23 41 45 7-22 18-32 41-45 23-13 36-30 34-51-23 30-60 19-75 52Z"/>
+    <path d="M201 162v101m138-101v77c0 56-27 98-111 139"/>
+    <path d="M202 208c11 27 36 47 68 47s58-20 69-47" stroke-linecap="round"/>
+    <path d="M227 184c-11 18 8 33 25 20m61-20c11 18-8 33-25 20" stroke-width="7" stroke-linecap="round"/>
+    <path d="M175 307c17-10 25-26 33-39 10-17 26-20 44-11 37 18 19 66-43 105m-24-34c20-9 35-26 41-47m-33 68c29-14 48-38 56-68m-2 52c35-14 63-45 68-92m-51 125 17 30m3-41 21 27" stroke-linecap="round"/>
+    <use href="#branch"/>
+    <use href="#branch" transform="translate(540) scale(-1 1)"/>
+  </g>
+</svg>
